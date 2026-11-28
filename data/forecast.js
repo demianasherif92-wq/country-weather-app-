@@ -1,6 +1,6 @@
 const request = require("request")
 const forecast =(latitude, longitude, callback) => {
-    const url = "https://api.weatherapi.com/v1/current.json?key=YOUR API KEY&q=" + latitude + "," + longitude + "&aqi=no"
+    const url = "https://api.weatherapi.com/v1/current.json?key=YOUR API KEY&q=" + latitude + "," + longitude 
     request({url, json:true},(error, response)=>{
         if(error)
         {
